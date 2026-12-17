@@ -1,0 +1,4 @@
+def greet_team(member_name):
+    return f"Вітаємо в командному проєкті, {member_name}!"
+
+print(greet_team("Студент"))
